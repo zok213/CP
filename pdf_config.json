@@ -1,0 +1,20 @@
+{
+  "stylesheet": ["pdf_styles.css"],
+  "highlight_style": "github",
+  "pdf_options": {
+    "format": "A4",
+    "printBackground": true,
+    "margin": {
+      "top": "22mm",
+      "bottom": "24mm",
+      "left": "22mm",
+      "right": "22mm"
+    }
+  },
+  "launch_options": {
+    "args": ["--allow-file-access-from-files", "--disable-web-security"]
+  },
+  "marked_options": {
+    "breaks": false
+  }
+}

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editor
+.idea/
+*.swp
+*.swo
+
+# C/C++ compiled (if any)
+*.exe
+*.o
+
+# Input / Output files for local testing
+input.txt
+output.txt
+*.in
+*.out
+
+# Ignore workspace settings but keep tasks.json for build commands
+.vscode/*
+!.vscode/tasks.json
