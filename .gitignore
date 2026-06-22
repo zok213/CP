@@ -21,3 +21,12 @@ output.txt
 # Ignore workspace settings but keep tasks.json for build commands
 .vscode/*
 !.vscode/tasks.json
+
+# Ignore PDF Generation tools & assets (Student doesn't need to push these)
+download_fonts.py
+pdf_config.json
+pdf_styles.css
+fonts/
+
+# Ignore internal automation scripts used by AI
+scripts/
